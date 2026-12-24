@@ -68,7 +68,7 @@ Ask what happened to any order, in English, Hindi or Hinglish. An LLM picks a te
 
 `Neo4j` `LangGraph` `FastAPI` `Next.js`
 
-[Code](https://github.com/VirensinIITBHU/Graph-Query-Engine) · [Architecture](https://github.com/VirensinIITBHU/Graph-Query-Engine/blob/main/ARCHITECTURE.md)
+[Code](https://github.com/VirensinIITBHU/Graph-Query-Engine) · [Architecture](https://github.com/VirensinIITBHU/Graph-Query-Engine/blob/HEAD/ARCHITECTURE.md)
 
 <br clear="both">
 
