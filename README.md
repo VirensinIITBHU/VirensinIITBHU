@@ -30,6 +30,12 @@
   <a href="https://www.linkedin.com/in/virendra-singh-08b0532b4/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/VirensinIITBHU?achievement=pull-shark&tab=achievements"><img src="assets/badge-pull-shark.svg" width="96" alt="GitHub achievement: Pull Shark"></a>
+  <br>
+  <sub><b>Pull Shark</b> · GitHub achievement for merged pull requests</sub>
+</p>
+
 <a id="hiring"></a>
 ## The 30-second version
 
